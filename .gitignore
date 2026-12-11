@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Lab 01: дані з хешами паролів і логами не комітимо
+labs/lab01/data/
+.ruff_cache/
